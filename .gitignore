@@ -1,0 +1,24 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Large/generated outputs
+outputs/
+runs/
+
+# Local datasets and media
+data/095.교통사고 영상 데이터/
+data/raw_videos/
+data/uploads/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.zip
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/

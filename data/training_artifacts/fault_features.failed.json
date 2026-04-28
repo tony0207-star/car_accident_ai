@@ -1,0 +1,8 @@
+[
+  {
+    "video_stem": "bb_1_130525_vehicle_238_22311",
+    "source_zip_path": "C:\\Users\\tony_\\car_accident_ai\\data\\095.교통사고 영상 데이터\\01.데이터\\1.Training\\원천데이터_231108_add\\TS_차대차_영상_고속도로(자동차전용도로)포함.zip",
+    "source_video_entry": "bb_1_130525_vehicle_238_22311.mp4",
+    "error": "Bad CRC-32 for file 'bb_1_130525_vehicle_238_22311.mp4'"
+  }
+]

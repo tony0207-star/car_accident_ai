@@ -1,0 +1,44 @@
+{
+  "features_csv": "C:\\Users\\tony_\\car_accident_ai\\data\\training_artifacts\\fault_features.csv",
+  "model_npz": "C:\\Users\\tony_\\car_accident_ai\\models\\fault_regressor_v1.npz",
+  "rows_total": 999,
+  "rows_train": 799,
+  "rows_val": 99,
+  "rows_test": 101,
+  "l2": 1.0,
+  "train_metrics": {
+    "mae": 26.329294204711914,
+    "rmse": 32.35645294189453,
+    "within_10pct_ratio": 0.2565707133917397
+  },
+  "val_metrics": {
+    "mae": 32.1589469909668,
+    "rmse": 38.9119873046875,
+    "within_10pct_ratio": 0.16161616161616163
+  },
+  "test_metrics": {
+    "mae": 32.748775482177734,
+    "rmse": 39.60260009765625,
+    "within_10pct_ratio": 0.1782178217821782
+  },
+  "heuristic_baseline_train": {
+    "mae": 35.39424133300781,
+    "rmse": 43.587554931640625,
+    "within_10pct_ratio": 0.2765957446808511
+  },
+  "heuristic_baseline_val": {
+    "mae": 38.48484802246094,
+    "rmse": 47.02245330810547,
+    "within_10pct_ratio": 0.26262626262626265
+  },
+  "heuristic_baseline_test": {
+    "mae": 38.51485061645508,
+    "rmse": 45.45697784423828,
+    "within_10pct_ratio": 0.21782178217821782
+  },
+  "improvement_vs_heuristic": {
+    "train_mae_delta": 9.064947128295898,
+    "val_mae_delta": 6.325901031494141,
+    "test_mae_delta": 5.766075134277344
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "manifest_csv": "C:\\Users\\tony_\\car_accident_ai\\data\\training_artifacts\\fault_manifest.csv",
+  "output_csv": "C:\\Users\\tony_\\car_accident_ai\\data\\training_artifacts\\fault_features.csv",
+  "model_path": "C:\\Users\\tony_\\car_accident_ai\\yolov8n.pt",
+  "requested_samples": 1000,
+  "success": 999,
+  "failed": 1,
+  "append": true,
+  "skip_existing": true,
+  "existing_rows_detected": 0,
+  "failed_log": "C:\\Users\\tony_\\car_accident_ai\\data\\training_artifacts\\fault_features.failed.json"
+}

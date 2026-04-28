@@ -1,0 +1,7 @@
+{
+  "training_root": "C:\\Users\\tony_\\car_accident_ai\\data\\095.교통사고 영상 데이터\\01.데이터\\1.Training",
+  "paired_tl_ts_zip_count": 3,
+  "manifest_rows": 4324,
+  "missing_source_count": 0,
+  "output_csv": "C:\\Users\\tony_\\car_accident_ai\\data\\training_artifacts\\fault_manifest.csv"
+}
